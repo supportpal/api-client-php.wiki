@@ -7,7 +7,9 @@ In this wiki, we will cover installing and using the client, all endpoints avail
 The API client has the following system requirements:
 - PHP 7.2.5+
 
-# Installation
+# Getting Started
+
+## Installation
 
 The API client can be installed using <a href="https://packagist.org/packages/supportpal/api-client-php">Composer</a>:
 
@@ -15,7 +17,7 @@ The API client can be installed using <a href="https://packagist.org/packages/su
 composer require supportpal/api-client-php
 ```
 
-# Configuration
+## Configuration
 
 Using the API requires the API URL and an API token. The API URL is your help desk system URL (excluding the locale) appended with `/api`. In our example below, the system URL is `https://www.example.com/support`.
 
