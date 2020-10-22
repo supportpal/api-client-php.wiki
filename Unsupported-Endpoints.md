@@ -1,4 +1,6 @@
-For API endpoints unsupported by this library, you can construct a generic request using the request factory.
+# Constructing a request
+
+For unimplemented API endpoints, you can construct a generic request using the request factory.
 
 ```php
 $request = $supportPal->getRequestFactory()
@@ -6,6 +8,10 @@ $request = $supportPal->getRequestFactory()
 
 $response = $supportPal->sendRequest($request);
 ```
+
+\* Please send a PR, with tests, if you're using a new API end point!
+
+# Processing a response
 
 The response object implements a PSR-7 response, `Psr\Http\Message\ResponseInterface`, see https://docs.guzzlephp.org/en/stable/quickstart.html#using-responses for more information.
 
@@ -16,9 +22,9 @@ $body = (string) $response->getBody();
 $data = json_decode($body, true);
 ```
 
-## Examples
+# Examples
 
-### Fetching comments
+## Fetching comments
 
 ```php
 $request = $supportPal->getRequestFactory()
@@ -27,7 +33,7 @@ $request = $supportPal->getRequestFactory()
 $supportPal->sendRequest($request);
 ```
 
-### Fetching comments awaiting moderation
+## Fetching comments awaiting moderation
 
 ```php
 $request = $supportPal->getRequestFactory()
@@ -36,7 +42,7 @@ $request = $supportPal->getRequestFactory()
 $supportPal->sendRequest($request);
 ```
 
-### Posting a comment
+## Posting a comment
 
 ```php
 $data = [
@@ -53,7 +59,7 @@ $request = $supportPal->getRequestFactory()
 $supportPal->sendRequest($request);
 ```
 
-### Deleting a comment
+## Deleting a comment
 
 ```php
 $request = $supportPal->getRequestFactory()
