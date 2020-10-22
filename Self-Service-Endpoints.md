@@ -94,3 +94,11 @@ $api->postComment(Comment $comment);
 ```php
 $settings = $api->getSelfServiceSettings();
 ```
+
+## Tags
+
+#### `GET /selfservice/tag/{id}`
+
+```php
+$tag = $api->getTag(1);
+```
