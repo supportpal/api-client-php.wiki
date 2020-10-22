@@ -1,4 +1,4 @@
-Depending on the function called, the response from the client will either be a single model or a `\SupportPal\ApiClient\Model\Collection\Collection` object, which is a collection of models.
+For successful calls, depending on the function called, the response from the client will either be a single model or a `\SupportPal\ApiClient\Model\Collection\Collection` object, which is a collection of models.
 
 ## Models
 
@@ -44,3 +44,7 @@ $models = $users->getCount();
 ```
 
 Each model in the array can handled in the same way as listed above.
+
+## Exception Handling
+
+For API calls that fail or error for some reason, a `\SupportPal\ApiClient\Exception\HttpResponseException` exception is raised. The exception message will contain the error message delivered from the API.
