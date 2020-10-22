@@ -62,7 +62,7 @@ $category = $api->getCategory();
 
 #### `GET /selfservice/comment`
 
-```
+```php
 $comments = $api->getComments();
 ```
 
@@ -74,7 +74,7 @@ $comments = $api->getComments(['type_id' => 1]);
 
 #### `POST /selfservice/comment`
 
-```
+```php
 $comment = new \SupportPal\ApiClient\Model\Comment;
 $comment->fill([
     'text'         => 'foo',
@@ -85,4 +85,12 @@ $comment->fill([
     'notify_reply' => 0
 ]);
 $api->postComment(Comment $comment);
+```
+
+## Settings
+
+#### `GET /selfservice/settings`
+
+```php
+$settings = $api->getSelfServiceSettings();
 ```
