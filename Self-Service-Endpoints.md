@@ -105,7 +105,7 @@ $tag = $api->getTag(1);
 
 ## Types
 
-#### `GET /seflservice/type`
+#### `GET /selfservice/type`
 
 ```php
 $types = $api->getTypes();
