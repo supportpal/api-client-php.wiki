@@ -2,7 +2,7 @@ For API endpoints unsupported by this library, you can construct a generic reque
 
 ```php
 $request = $supportPal->getRequestFactory()
-    ->create($method, $endpoint, $bodyData, $queryData);
+    ->create($method, $endpoint, $headers = [], $bodyData = []);
 
 $supportPal->sendRequest($request);
 ```
@@ -22,7 +22,7 @@ $supportPal->sendRequest($request);
 
 ```php
 $request = $supportPal->getRequestFactory()
-    ->create('GET', 'selfservice/comment', ['status' => 0]);
+    ->create('GET', 'selfservice/comment', [], ['status' => 0]);
 
 $supportPal->sendRequest($request);
 ```
