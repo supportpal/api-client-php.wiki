@@ -4,7 +4,16 @@ For API endpoints unsupported by this library, you can construct a generic reque
 $request = $supportPal->getRequestFactory()
     ->create($method, $endpoint, $headers = [], $bodyData = []);
 
-$supportPal->sendRequest($request);
+$response = $supportPal->sendRequest($request);
+```
+
+The response object implements a PSR-7 response, `Psr\Http\Message\ResponseInterface`, see https://docs.guzzlephp.org/en/stable/quickstart.html#using-responses for more information.
+
+As the SupportPal API returns JSON, you will need to decode the string to be able to use it.
+
+```php
+$body = (string) $response->getBody();
+$data = json_decode($body, true);
 ```
 
 ## Examples
