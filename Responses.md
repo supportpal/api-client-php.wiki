@@ -8,7 +8,7 @@ If we fetch a single user, our response will be a [User](https://github.com/supp
 $user = $api->getUser(123);
 ```
 
-We would be able to access the attributes on the model using getters:
+Model data can be accessed via getters methods:
 
 ```php
 $firstname = $user->getFirstname(); // 'John'
@@ -18,6 +18,8 @@ $formattedName = $user->getFormattedName(); // 'John Doe'
 
 $active = $user->getActive(); // 1
 ```
+
+\* The attributes returned from the API use `snake_case` while the getters defined in this library use `camelCase`.
 
 ## Collections
 
