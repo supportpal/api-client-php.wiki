@@ -29,9 +29,32 @@ $apiUrl = 'https://www.example.com/support/api';
 $apiToken = 'JF9veGtKLw&8lVddyL9z14n&E3Y9JA65';
 ```
 
-All supported API endpoints can be accessed through the `getApi` function.
+These are fed to the `SupportPal` class to initialise the client.
 
 ```php
 $supportPal = new \SupportPal\ApiClient\SupportPal($apiUrl, $apiToken);
+```
+
+## Usage
+
+All supported API endpoints can be accessed through the `getApi` function.
+
+```php
 $api = $supportPal->getApi();
 ```
+
+### Example: Fetching Tickets
+
+To fetch tickets (`GET /ticket/ticket` endpoint), you would need to call the `getTickets` function. 
+
+```php
+$tickets = $api->getTickets();
+```
+
+If you needed to filter the tickets, for example only fetch open tickets, you can add filtering options in an array as a parameter to the call.
+
+```php
+$tickets = $api->getTickets(['status' => 1]);
+```
+
+Find all the supported endpoints under the Reference section in the Wiki sidebar.
