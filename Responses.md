@@ -29,7 +29,7 @@ If we fetch multiple users, our response will be a collection which contains an 
 $users = $api->getUsers();
 ```
 
-The collection class allows you to:
+The collection class contains the following attributes:
 
 ```php
 // The total number of records that were found for this endpoint, not considering 
@@ -40,10 +40,13 @@ $count = $users->getCount(); // 1000
 $modelsCount = $users->getModelsCount(); // 50
 
 // An array of models.
-$models = $users->getCount();
+$models = $users->getModels();
+foreach ($models as $model) {
+    ...
+}
 ```
 
-Each model in the array can handled in the same way as listed above.
+Each model in the array can be handled in the same way as described above.
 
 ## Exception Handling
 
