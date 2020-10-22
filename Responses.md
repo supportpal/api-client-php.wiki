@@ -27,7 +27,7 @@ If we fetch multiple users, our response will be a collection which contains an 
 $users = $api->getUsers();
 ```
 
-Our collection class will contain three attributes:
+The collection class allows you to:
 
 ```php
 // The total number of records that were found for this endpoint, not considering 
