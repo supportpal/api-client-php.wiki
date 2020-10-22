@@ -30,7 +30,8 @@ $users = $api->getUsers();
 Our collection class will contain three attributes:
 
 ```php
-// The total number of records that were found for this endpoint, not considering the `limit` or `start` options. Useful for pagination.
+// The total number of records that were found for this endpoint, not considering 
+// the `limit` or `start` options. Useful for pagination.
 $count = $users->getCount(); // 1000
 
 // The total number of models included in the response data.
