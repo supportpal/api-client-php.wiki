@@ -102,3 +102,17 @@ $settings = $api->getSelfServiceSettings();
 ```php
 $tag = $api->getTag(1);
 ```
+
+## Types
+
+#### `GET /seflservice/type`
+
+```php
+$types = $api->getTypes();
+```
+
+Additional filtering options are available. For a full list of filtering options, see https://api.supportpal.com/api.html#self-service-type-get
+
+```php
+$types = $api->getTypes(['brand_id' => 1]);
+```
