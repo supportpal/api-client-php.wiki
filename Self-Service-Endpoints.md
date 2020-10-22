@@ -72,7 +72,7 @@ Additional filtering options are available. For a full list of available filteri
 $comments = $api->getComments(['type_id' => 1]);
 ```
 
-#### `POST /seflservice/comment
+#### `POST /selfservice/comment`
 
 ```
 $comment = new \SupportPal\ApiClient\Model\Comment;
