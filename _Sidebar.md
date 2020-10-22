@@ -16,12 +16,12 @@
 
 [home]: https://github.com/supportpal/api-client-php/wiki
 
-[requirements]: https://github.com/supportpal/api-client-php/Requirements
-[installation]: https://github.com/supportpal/api-client-php/Installation
-[configuration]: https://github.com/supportpal/api-client-php/Configuration
+[requirements]: https://github.com/supportpal/api-client-php/wiki/Requirements
+[installation]: https://github.com/supportpal/api-client-php/wiki/Installation
+[configuration]: https://github.com/supportpal/api-client-php/wiki/Configuration
 
-[coreendpoints]: https://github.com/supportpal/api-client-php/Core-Endpoints
-[userendpoints]: https://github.com/supportpal/api-client-php/User-Endpoints
-[ticketendpoints]: https://github.com/supportpal/api-client-php/Ticket-Endpoints
-[selfserviceendpoints]: https://github.com/supportpal/api-client-php/Self-Service-Endpoints
-[unsupportedendpoints]: https://github.com/supportpal/api-client-php/Unsupported-Endpoints
+[coreendpoints]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints
+[userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
+[ticketendpoints]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints
+[selfserviceendpoints]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints
+[unsupportedendpoints]: https://github.com/supportpal/api-client-php/wiki/Unsupported-Endpoints
