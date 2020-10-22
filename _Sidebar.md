@@ -1,11 +1,13 @@
 * [Home][home]
 
-## Getting Started
+**Getting Started**
+
 * [Requirements][requirements]
 * [Installation][installation]
 * [Configuration][configuration]
 
-## Documentation
+**Documentation**
+
 * [Core Endpoints][coreendpoints]
 * [User Endpoints][userendpoints]
 * [Ticket Endpoints][ticketendpoints]
