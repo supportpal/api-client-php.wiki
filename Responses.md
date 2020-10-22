@@ -1,6 +1,6 @@
 Depending on the function called, the response from the client will either be a single model or a `\SupportPal\ApiClient\Model\Collection\Collection` object, which is a collection of models.
 
-# Models
+## Models
 
 If we fetch a single user, our response will be a [User](https://github.com/supportpal/api-client-php/blob/master/src/Model/User/User.php) model:
 
@@ -19,7 +19,7 @@ $formattedName = $user->getFormattedName(); // 'John Doe'
 $active = $user->getActive(); // 1
 ```
 
-# Collections
+## Collections
 
 If we fetch multiple users, our response will be a collection which contains an array of [User](https://github.com/supportpal/api-client-php/blob/master/src/Model/User/User.php) models:
 
