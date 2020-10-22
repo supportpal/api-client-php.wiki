@@ -1,6 +1,7 @@
 * [Home][home]
 * [Requirements][requirements]
 * [Getting Started][gettingstarted]
+* [Usage][usage]
 * [Responses][responses]
 * [Unsupported Endpoints][unsupportedendpoints]
 
@@ -16,6 +17,7 @@
 [home]: https://github.com/supportpal/api-client-php/wiki
 [requirements]: https://github.com/supportpal/api-client-php/wiki#requirements
 [gettingstarted]: https://github.com/supportpal/api-client-php/wiki#getting-started
+[usage]: https://github.com/supportpal/api-client-php/wiki#usage
 [responses]: https://github.com/supportpal/api-client-php/wiki/Responses
 [unsupportedendpoints]: https://github.com/supportpal/api-client-php/wiki/Unsupported-Endpoints
 
