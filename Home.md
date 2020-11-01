@@ -68,7 +68,7 @@ $api = new \SupportPal\ApiClient\SupportPal($context, $requestDefaults);
 
 The library's core class `\SupportPal\ApiClient\SupportPal` exposes an end point for each section of the API:
 * `getCoreApi`
-* `getSelfserviceApi`
+* `getSelfServiceApi`
 * `getTicketApi`
 * `getUserApi`
 
