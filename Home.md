@@ -78,7 +78,7 @@ use SupportPal\ApiClient\Model\ApiContext;
 use SupportPal\ApiClient\SupportPal;
 
 $api = new SupportPal(new ApiContext('example.com', 'foo'));
-$settings = $api->getCoreApi()->getSettings();
+
 echo $api->getCoreApi()->getSettings()->getSetting('admin_folder'); // "admin"
 ```
 
