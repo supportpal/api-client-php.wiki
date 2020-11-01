@@ -66,4 +66,20 @@ $sp = new \SupportPal\ApiClient\SupportPal($apiContext, $requestDefaults);
 
 ## Usage
 
+The library's core class `\SupportPal\ApiClient\SupportPal` exposes an end point for each section of the API:
+* `getCoreApi`
+* `getSelfserviceApi`
+* `getTicketApi`
+* `getUserApi`
+
+For example:
+```php
+use SupportPal\ApiClient\Model\ApiContext;
+use SupportPal\ApiClient\SupportPal;
+
+$api = new SupportPal(new ApiContext('example.com', 'foo'));
+$settings = $api->getCoreApi()->getSettings();
+$adminFolder = $api->getCoreApi()->getSettings()->getSetting('admin_folder');
+```
+
 Find all the supported endpoints under the Reference section in the Wiki sidebar.
