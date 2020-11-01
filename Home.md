@@ -29,8 +29,8 @@ You can initialise the API client by creating an `ApiContext`.
 $hostname = 'example.com';
 $apiToken = 'JF9veGtKLw&8lVddyL9z14n&E3Y9JA65';
 
-$apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
-$sp = new \SupportPal\ApiClient\SupportPal($apiContext);
+$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$api = new \SupportPal\ApiClient\SupportPal($context);
 ```
 
 #### Additional Configuration Options
@@ -40,8 +40,8 @@ $sp = new \SupportPal\ApiClient\SupportPal($apiContext);
 If your help desk runs from a sub directory, for example `https://example.com/support`, you can initialise the client like so:
 
 ```php
-$apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
-$apiContext->setPath('support');
+$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context->setPath('support');
 ```
 
 ##### Insecure connections:
@@ -49,8 +49,8 @@ $apiContext->setPath('support');
 By default the API client uses `https`. If you haven't setup an SSL certificate for your help desk you can switch to `http`:
 
 ```php
-$apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
-$apiContext->setScheme('http')->setPort(80);
+$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context->setScheme('http')->setPort(80);
 ```
 
 ##### Disable SSL vertification:
@@ -58,10 +58,10 @@ $apiContext->setScheme('http')->setPort(80);
 If you're using a self-signed certificate, you will need to disable SSL verification:
 
 ```php
-$apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $requestDefaults = new \SupportPal\ApiClient\Model\RequestDefaults;
 $requestDefaults->disableSsl();
-$sp = new \SupportPal\ApiClient\SupportPal($apiContext, $requestDefaults);
+$api = new \SupportPal\ApiClient\SupportPal($context, $requestDefaults);
 ```
 
 ## Usage
