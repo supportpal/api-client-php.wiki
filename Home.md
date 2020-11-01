@@ -66,24 +66,4 @@ $sp = new \SupportPal\ApiClient\SupportPal($apiContext, $requestDefaults);
 
 ## Usage
 
-All supported API endpoints can be accessed through the `getApi` function.
-
-```php
-$api = $supportPal->getApi();
-```
-
-### Example: Fetching Tickets
-
-To fetch tickets (`GET /ticket/ticket` endpoint), you would need to call the `getTickets` function. 
-
-```php
-$tickets = $api->getTickets();
-```
-
-If you needed to filter the tickets, for example only fetch open tickets, you can add filtering options in an array as a parameter to the call.
-
-```php
-$tickets = $api->getTickets(['status' => 1]);
-```
-
 Find all the supported endpoints under the Reference section in the Wiki sidebar.
