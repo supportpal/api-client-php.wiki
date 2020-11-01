@@ -33,9 +33,9 @@ $apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $sp = new \SupportPal\ApiClient\SupportPal($apiContext);
 ```
 
-##### Additional Configuration Options
+#### Additional Configuration Options
 
-**Installations from sub-directories:**
+##### Installations from sub-directories:
 
 If your help desk runs from a sub directory, for example `https://example.com/support`, you can initialise the client like so:
 
@@ -44,7 +44,7 @@ $apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $apiContext->setPath('support');
 ```
 
-**Insecure connections:**
+##### Insecure connections:
 
 By default the API client uses `https`. If you haven't setup an SSL certificate for your help desk you can switch to `http`:
 
@@ -53,7 +53,7 @@ $apiContext = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $apiContext->setScheme('http')->setPort(80);
 ```
 
-**Disable SSL vertification:**
+##### Disable SSL vertification:
 
 If you're using a self-signed certificate, you will need to disable SSL verification:
 
