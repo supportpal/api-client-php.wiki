@@ -5,19 +5,19 @@ Below are the currently supported core endpoints.
 #### `GET /core/brand`
 
 ```php
-$brands = $api->getBrands();
+$brands = $api->getCoreApi()->getBrands();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#core-brand-get
 
 ```php
-$brands = $api->getBrands(['enabled' => 1]);
+$brands = $api->getCoreApi()->getBrands(['enabled' => 1]);
 ```
 
 #### `GET /core/brand/{id}`
 
 ```php
-$brands = $api->getBrand($id);
+$brands = $api->getCoreApi()->getBrand($id);
 ```
 
 ## General Settings
@@ -25,5 +25,5 @@ $brands = $api->getBrand($id);
 #### `GET /core/settings`
 
 ```php
-$settings = $api->getCoreSettings();
+$settings = $api->getCoreApi()->getSettings();
 ```
