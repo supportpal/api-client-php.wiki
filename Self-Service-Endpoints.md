@@ -5,37 +5,37 @@ Below are the currently supported self-service endpoints.
 #### `GET /selfservice/article`
 
 ```php
-$articles = $api->getArticles();
+$articles = $api->getSelfServiceApi()->getArticles();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get
 
 ```php
-$articles = $api->getArticles(['type_id' => 1]);
+$articles = $api->getSelfServiceApi()->getArticles(['type_id' => 1]);
 ```
 
 #### `GET /selfservice/article/{id}`
 
 ```php
-$article = $api->getArticle(1);
+$article = $api->getSelfServiceApi()->getArticle(1);
 ```
 
 Additional query parameters are available. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get-1
 
 ```php
-$article = $api->getArticle(1, ['type_id' => 1, 'increment_views' => 1]);
+$article = $api->getSelfServiceApi()->getArticle(1, ['type_id' => 1, 'increment_views' => 1]);
 ```
 
 #### `GET /selfservice/article/search`
 
 ```php
-$articles = $api->getArticlesByTerm('foo');
+$articles = $api->getSelfServiceApi()->getArticlesByTerm('foo');
 ```
 
 Additional filtering options are available. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get-2
 
 ```php
-$articles = $api->getArticlesByTerm('foo', ['type_id' => 1]);
+$articles = $api->getSelfServiceApi()->getArticlesByTerm('foo', ['type_id' => 1]);
 ```
 
 ## Categories
@@ -43,19 +43,19 @@ $articles = $api->getArticlesByTerm('foo', ['type_id' => 1]);
 #### `GET /selfservice/category`
 
 ```php
-$categories = $api->getCategories();
+$categories = $api->getSelfServiceApi()->getCategories();
 ```
 
 Additional filtering options are available. For a full list of available filtering options, see https://api.supportpal.com/api.html#self-service-category-get
 
 ```php
-$categories = $api->getCategories(['type_id' => 1]);
+$categories = $api->getSelfServiceApi()->getCategories(['type_id' => 1]);
 ```
 
 #### `GET /selfservice/category/{id}`
 
 ```php
-$category = $api->getCategory();
+$category = $api->getSelfServiceApi()->getCategory();
 ```
 
 ## Comments
@@ -63,19 +63,19 @@ $category = $api->getCategory();
 #### `GET /selfservice/comment`
 
 ```php
-$comments = $api->getComments();
+$comments = $api->getSelfServiceApi()->getComments();
 ```
 
 Additional filtering options are available. For a full list of available filtering options, see https://api.supportpal.com/api.html#self-service-comment-get
 
 ```
-$comments = $api->getComments(['type_id' => 1]);
+$comments = $api->getSelfServiceApi()->getComments(['type_id' => 1]);
 ```
 
 #### `POST /selfservice/comment`
 
 ```php
-$comment = new \SupportPal\ApiClient\Model\Comment;
+$comment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateComment;
 $comment->fill([
     'text'         => 'foo',
     'article_id'   => 3,
@@ -84,7 +84,7 @@ $comment->fill([
     'status'       => 3,
     'notify_reply' => 0
 ]);
-$api->postComment(Comment $comment);
+$api->getSelfServiceApi()->postComment($comment);
 ```
 
 ## Settings
@@ -92,7 +92,7 @@ $api->postComment(Comment $comment);
 #### `GET /selfservice/settings`
 
 ```php
-$settings = $api->getSelfServiceSettings();
+$settings = $api->getSelfServiceApi()->getSettings();
 ```
 
 ## Tags
@@ -100,7 +100,7 @@ $settings = $api->getSelfServiceSettings();
 #### `GET /selfservice/tag/{id}`
 
 ```php
-$tag = $api->getTag(1);
+$tag = $api->getSelfServiceApi()->getTag(1);
 ```
 
 ## Types
@@ -108,11 +108,11 @@ $tag = $api->getTag(1);
 #### `GET /selfservice/type`
 
 ```php
-$types = $api->getTypes();
+$types = $api->getSelfServiceApi()->getTypes();
 ```
 
 Additional filtering options are available. For a full list of filtering options, see https://api.supportpal.com/api.html#self-service-type-get
 
 ```php
-$types = $api->getTypes(['brand_id' => 1]);
+$types = $api->getSelfServiceApi()->getTypes(['brand_id' => 1]);
 ```
