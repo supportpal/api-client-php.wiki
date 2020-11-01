@@ -79,7 +79,7 @@ use SupportPal\ApiClient\SupportPal;
 
 $api = new SupportPal(new ApiContext('example.com', 'foo'));
 $settings = $api->getCoreApi()->getSettings();
-$adminFolder = $api->getCoreApi()->getSettings()->getSetting('admin_folder');
+echo $api->getCoreApi()->getSettings()->getSetting('admin_folder'); // "admin"
 ```
 
 Find all the supported endpoints under the Reference section in the Wiki sidebar.
