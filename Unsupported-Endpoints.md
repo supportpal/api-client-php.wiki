@@ -3,10 +3,11 @@
 For unimplemented API endpoints, you can construct a generic request using the request factory.
 
 ```php
-$request = $supportPal->getRequestFactory()
+$request = $api
+    ->getRequestFactory()
     ->create($method, $endpoint, $headers = [], $bodyData = []);
 
-$response = $supportPal->sendRequest($request);
+$response = $api->sendRequest($request);
 ```
 
 \* Please send a PR, with tests, if you're using a new API end point!
@@ -27,19 +28,21 @@ $data = json_decode($body, true);
 ### Fetching comments
 
 ```php
-$request = $supportPal->getRequestFactory()
+$request = $api
+    ->getRequestFactory()
     ->create('GET', 'selfservice/comment');
 
-$supportPal->sendRequest($request);
+$api->sendRequest($request);
 ```
 
 ### Fetching comments awaiting moderation
 
 ```php
-$request = $supportPal->getRequestFactory()
+$request = $api
+    ->getRequestFactory()
     ->create('GET', 'selfservice/comment', [], ['status' => 0]);
 
-$supportPal->sendRequest($request);
+$api->sendRequest($request);
 ```
 
 ### Posting a comment
@@ -53,17 +56,19 @@ $data = [
     'status'       => 3,
     'notify_reply' => 0,
 ];
-$request = $supportPal->getRequestFactory()
+$request = $api
+    ->getRequestFactory()
     ->create('POST', 'selfservice/comment', [], $data);
 
-$supportPal->sendRequest($request);
+$api->sendRequest($request);
 ```
 
 ### Deleting a comment
 
 ```php
-$request = $supportPal->getRequestFactory()
+$request = $api
+    ->getRequestFactory()
     ->create('DELETE', 'selfservice/comment/1');
 
-$supportPal->sendRequest($request);
+$api->sendRequest($request);
 ```
