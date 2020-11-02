@@ -50,7 +50,7 @@ By default the API client uses `https`. If you haven't setup an SSL certificate 
 
 ```php
 $context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
-$context->setScheme('http')->setPort(80);
+$context->disableSsl();
 ```
 
 ##### Disable SSL vertification:
@@ -60,7 +60,7 @@ If you're using a self-signed certificate, you will need to disable SSL verifica
 ```php
 $context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $requestDefaults = new \SupportPal\ApiClient\Model\RequestDefaults;
-$requestDefaults->disableSsl();
+$requestDefaults->disableSslVerification();
 $api = new \SupportPal\ApiClient\SupportPal($context, $requestDefaults);
 ```
 
