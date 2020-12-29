@@ -11,6 +11,9 @@
     * [Brands][coreendpoints-brands]
     * [General Settings][coreendpoints-generalsettings]
 * [User Endpoints][userendpoints]
+    * [Custom Fields][userendpoints-customfields]
+    * [Users][userendpoints-users]
+    * [User Groups][userendpoints-usergroups]
 * [Ticket Endpoints][ticketendpoints]
 * [Self-Service Endpoints][selfserviceendpoints]
     * [Articles][selfserviceendpoints-articles]
@@ -32,6 +35,10 @@
 [coreendpoints-generalsettings]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#general-settings
 
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
+[userendpoints-customfields]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#custom-fields
+[userendpoints-users]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#users
+[userendpoints-usergroups]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#user-groups
+
 [ticketendpoints]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints
 
 [selfserviceendpoints]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints
