@@ -1,31 +1,5 @@
 Below are the currently supported ticket endpoints.
 
-## Attachments
-
-#### `GET /ticket/attachment`
-
-```php
-$attachments = $api->getTicketApi()->getAttachments();
-```
-
-You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-attachment-get
-
-```php
-$attachments = $api->getTicketApi()->getAttachments(['ticket_id' => 1]);
-```
-
-#### `GET /ticket/attachment/{id}`
-
-```php
-$attachment = $api->getTicketApi()->getAttachment(1);
-```
-
-#### `GET /ticket/attachment/{id}/download`
-
-```php
-$api->getTicketApi()->downloadAttachment(1);
-```
-
 ## Channel Settings
 
 #### `GET /ticket/channel/{channel}/settings`
@@ -74,4 +48,141 @@ $departments = $api->getTicketApi()->getDepartments(['department_id' => 1, 'publ
 
 ```php
 $department = $api->getTicketApi()->getDepartment(1);
+```
+
+## Priorities
+
+#### `GET /ticket/priority`
+
+```php
+$priorities = $api->getTicketApi()->getPriorities();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-priority-get
+
+```php
+$priorities = $api->getTicketApi()->getPriorities(['department_id' => 1]);
+```
+
+#### `GET /ticket/priority/{id}`
+
+```php
+$priority = $api->getTicketApi()->getPriority(1);
+```
+
+## Settings
+
+#### `GET /ticket/settings`
+
+```php
+$settings = $api->getTicketApi()->getSettings();
+```
+
+## Statuses
+
+#### `GET /ticket/status`
+
+```php
+$status = $api->getTicketApi()->getStatuses();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-status-get
+
+```php
+$statuses = $api->getTicketApi()->getStatuses(['order_column' => 'name']);
+```
+
+#### `GET /ticket/status/{id}`
+
+```php
+$status = $api->getTicketApi()->getStatus(1);
+```
+
+
+## Tickets
+
+#### `GET /ticket/ticket`
+
+```php
+$tickets = $api->getTicketApi()->getTickets();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-ticket-get
+
+```php
+$tickets = $api->getTicketApi()->getTickets(['status' => '1,3,4']);
+```
+
+#### `GET /ticket/ticket/{id}`
+
+```php
+$ticket = $api->getTicketApi()->getTicket(1);
+```
+
+#### `POST /ticket/ticket`
+
+```php
+$ticket = $api->getTicketApi()->postTicket(['user' => 1, 'department' => 1, 'status' => 1, 'priority => 1, subject => 'Subject', 'text' => 'Message']);
+```
+
+#### `PUT /ticket/ticket/{id}`
+
+```php
+$ticket = $api->getTicketApi()->updateTicket(1, ['status' => 2]);
+```
+
+
+
+
+
+## Ticket Attachments
+
+#### `GET /ticket/attachment`
+
+```php
+$attachments = $api->getTicketApi()->getAttachments();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-attachment-get
+
+```php
+$attachments = $api->getTicketApi()->getAttachments(['ticket_id' => 1]);
+```
+
+#### `GET /ticket/attachment/{id}`
+
+```php
+$attachment = $api->getTicketApi()->getAttachment(1);
+```
+
+#### `GET /ticket/attachment/{id}/download`
+
+```php
+$api->getTicketApi()->downloadAttachment(1);
+```
+
+## Ticket Messages
+
+#### `GET /ticket/message`
+
+```php
+$messages = $api->getTicketApi()->getMessages();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#ticket-message-get
+
+```php
+$messages = $api->getTicketApi()->getMessages(['ticket_id' => 1, 'by' => 0]);
+```
+
+#### `GET /ticket/message/{id}`
+
+```php
+$message = $api->getTicketApi()->getMessage(1);
+```
+
+#### `POST /ticket/message`
+
+```php
+$message = $api->getTicketApi()->postMessage(['ticket_id' => 1, 'user_id' => 1, 'text' => 'Message']);
 ```
