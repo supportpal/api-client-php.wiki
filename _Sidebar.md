@@ -13,6 +13,12 @@
 * [User Endpoints][userendpoints]
 * [Ticket Endpoints][ticketendpoints]
 * [Self-Service Endpoints][selfserviceendpoints]
+    * [Articles][selfserviceendpoints-articles]
+    * [Categories][selfserviceendpoints-categories]
+    * [Comments][selfserviceendpoints-comments]
+    * [Settings][selfserviceendpoints-settings]
+    * [Tags][selfserviceendpoints-tags]
+    * [Types][selfserviceendpoints-types]
 
 [home]: https://github.com/supportpal/api-client-php/wiki
 [requirements]: https://github.com/supportpal/api-client-php/wiki#requirements
@@ -27,4 +33,11 @@
 
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
 [ticketendpoints]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints
+
 [selfserviceendpoints]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints
+[selfserviceendpoints-articles]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#articles
+[selfserviceendpoints-categories]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#categories
+[selfserviceendpoints-comments]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#comments
+[selfserviceendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#settings
+[selfserviceendpoints-tags]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#tags
+[selfserviceendpoints-types]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#types
