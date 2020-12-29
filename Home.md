@@ -4,8 +4,9 @@ In this wiki, we will cover installing and using the client, all endpoints avail
 
 ## Requirements
 
-The API client has the following system requirements:
-- PHP 7.2.5+
+The API client has the following minimum system requirements:
+- SupportPal 3.3.0
+- PHP 7.2.5
 
 ## Getting Started
 
@@ -20,8 +21,8 @@ composer require supportpal/api-client-php
 ### Configuration
 
 Use of this library requires two components:
-* The base URL of your help desk, for example `https://www.example.com/support` or `https://support.example.com`
-* An [API token](https://docs.supportpal.com/current/API+Tokens)
+* The hostname of your help desk installation, for example for `https://www.example.com/support` it would be `example.com` or for `https://support.example.com` it would be `support.example.com`.
+* An [API token](https://docs.supportpal.com/current/API+Tokens).
 
 You can initialise the API client by creating an `ApiContext`.
 
@@ -42,6 +43,13 @@ If your help desk runs from a sub directory, for example `https://example.com/su
 ```php
 $context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
 $context->setPath('support');
+```
+
+If you have not enabled pretty URLs, you will need to set the path to include `index.php`:
+
+```php
+$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context->setPath('index.php/support');
 ```
 
 ##### Insecure connections:
