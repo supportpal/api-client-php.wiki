@@ -1,5 +1,25 @@
 Below are the currently supported user endpoints.
 
+## Custom Fields
+
+#### `GET /user/customfield`
+
+```php
+$customfield = $api->getUserApi()->getCustomFields();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-custom-field-get
+
+```php
+$customfield = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
+```
+
+#### `GET /user/customfield/{id}`
+
+```php
+$customfield = $api->getUserApi()->getCustomField(1);
+```
+
 ## Users
 
 #### `GET /user/user`
@@ -12,4 +32,42 @@ You can filter the results as shown below. For a full list of supported filterin
 
 ```php
 $users = $api->getUserApi()->getUsers(['active' => 1]);
+```
+
+#### `GET /user/user/{id}`
+
+```php
+$user = $api->getUserApi()->getUser(1);
+```
+
+#### `POST /user/user`
+
+```php
+$user = $api->getUserApi()->postUser(['firstname' => 'Joe', 'lastname' => 'Bloggs', 'email' => 'email@email.com']);
+```
+
+#### `PUT /user/user/{id}`
+
+```php
+$user = $api->getUserApi()->updateUser(1, ['email' => 'newemail@email.com']);
+```
+
+## User Groups
+
+#### `GET /user/usergroup`
+
+```php
+$group = $api->getUserApi()->getGroups();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-user-group-get
+
+```php
+$group  = $api->getUserApi()->getGroups(['order_column' => 'name']);
+```
+
+#### `GET /user/usergroup/{id}`
+
+```php
+$group = $api->getUserApi()->getGroup(1);
 ```
