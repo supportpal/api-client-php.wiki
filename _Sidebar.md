@@ -15,6 +15,15 @@
     * [Users][userendpoints-users]
     * [User Groups][userendpoints-usergroups]
 * [Ticket Endpoints][ticketendpoints]
+    * [Channel Settings][ticketendpoints-channelsettings]
+    * [Custom Fields][ticketendpoints-customfields]
+    * [Departments][ticketendpoints-departments]
+    * [Priorities][ticketendpoints-priorities]
+    * [Settings][ticketendpoints-settings]
+    * [Statuses][ticketendpoints-statuses]
+    * [Tickets][ticketendpoints-tickets]
+    * [Ticket Attachments][ticketendpoints-ticketattachments]
+    * [Ticket Messages][ticketendpoints-ticketmessages]
 * [Self-Service Endpoints][selfserviceendpoints]
     * [Articles][selfserviceendpoints-articles]
     * [Categories][selfserviceendpoints-categories]
@@ -40,6 +49,15 @@
 [userendpoints-usergroups]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#user-groups
 
 [ticketendpoints]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints
+[ticketendpoints-channelsettings]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#channel-settings
+[ticketendpoints-customfields]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#custom-fields
+[ticketendpoints-departments]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#departments
+[ticketendpoints-priorities]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#priorities
+[ticketendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#settings
+[ticketendpoints-statuses]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#statuses
+[ticketendpoints-tickets]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#tickets
+[ticketendpoints-ticketattachments]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#ticket-attachments
+[ticketendpoints-ticketmessages]: https://github.com/supportpal/api-client-php/wiki/Ticket-Endpoints#ticket-messages
 
 [selfserviceendpoints]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints
 [selfserviceendpoints-articles]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#articles
