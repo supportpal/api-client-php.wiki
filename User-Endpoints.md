@@ -5,13 +5,13 @@ Below are the currently supported user endpoints.
 #### `GET /user/customfield`
 
 ```php
-$customfield = $api->getUserApi()->getCustomFields();
+$customfields = $api->getUserApi()->getCustomFields();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-custom-field-get
 
 ```php
-$customfield = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
+$customfields = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
 ```
 
 #### `GET /user/customfield/{id}`
@@ -57,13 +57,13 @@ $user = $api->getUserApi()->updateUser(1, ['email' => 'newemail@email.com']);
 #### `GET /user/usergroup`
 
 ```php
-$group = $api->getUserApi()->getGroups();
+$groups = $api->getUserApi()->getGroups();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-user-group-get
 
 ```php
-$group  = $api->getUserApi()->getGroups(['order_column' => 'name']);
+$groups = $api->getUserApi()->getGroups(['order_column' => 'name']);
 ```
 
 #### `GET /user/usergroup/{id}`
