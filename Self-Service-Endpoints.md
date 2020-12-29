@@ -68,7 +68,7 @@ $comments = $api->getSelfServiceApi()->getComments();
 
 Additional filtering options are available. For a full list of available filtering options, see https://api.supportpal.com/api.html#self-service-comment-get
 
-```
+```php
 $comments = $api->getSelfServiceApi()->getComments(['type_id' => 1]);
 ```
 
