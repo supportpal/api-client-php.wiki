@@ -122,7 +122,7 @@ $ticket = $api->getTicketApi()->getTicket(1);
 #### `POST /ticket/ticket`
 
 ```php
-$createTicket = (new CreateTicket)->fill([
+$createTicket = (new \SupportPal\ApiClient\Model\Ticket\Request\CreateTicket)->fill([
     'user' => 1,
     'department' => 1,
     'status' => 1,
