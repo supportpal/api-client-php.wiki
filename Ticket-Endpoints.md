@@ -136,7 +136,7 @@ $ticket = $api->getTicketApi()->postTicket($createTicket);
 #### `PUT /ticket/ticket/{id}`
 
 ```php
-$ticket = $api->getTicketApi()->updateTicket($ticketObject, ['status' => 2]); // $ticketObject should map to a ticket in helpdesk, optionally fetched from getTicket call.
+$ticket = $api->getTicketApi()->updateTicket($ticketObject, ['status' => 2]); // $ticketObject `id` field should map to a ticket in helpdesk, optionally fetched from getTicket call.
 ```
 
 
