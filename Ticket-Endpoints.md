@@ -122,7 +122,14 @@ $ticket = $api->getTicketApi()->getTicket(1);
 #### `POST /ticket/ticket`
 
 ```php
-$createTicket = (new CreateTicket)->fill(['user' => 1, 'department' => 1, 'status' => 1, 'priority' => 1, 'subject' => 'Subject', 'text' => 'Message']);
+$createTicket = (new CreateTicket)->fill([
+    'user' => 1,
+    'department' => 1,
+    'status' => 1,
+    'priority' => 1,
+    'subject' => 'Subject',
+    'text' => 'Message'
+]);
 $ticket = $api->getTicketApi()->postTicket($createTicket);
 ```
 
