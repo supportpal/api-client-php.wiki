@@ -122,7 +122,8 @@ $ticket = $api->getTicketApi()->getTicket(1);
 #### `POST /ticket/ticket`
 
 ```php
-$ticket = $api->getTicketApi()->postTicket(['user' => 1, 'department' => 1, 'status' => 1, 'priority => 1, subject => 'Subject', 'text' => 'Message']);
+$createTicket = (new CreateTicket)->fill(['user' => 1, 'department' => 1, 'status' => 1, 'priority' => 1, 'subject' => 'Subject', 'text' => 'Message']);
+$ticket = $api->getTicketApi()->postTicket($createTicket);
 ```
 
 #### `PUT /ticket/ticket/{id}`
@@ -184,5 +185,6 @@ $message = $api->getTicketApi()->getMessage(1);
 #### `POST /ticket/message`
 
 ```php
-$message = $api->getTicketApi()->postMessage(['ticket_id' => 1, 'user_id' => 1, 'text' => 'Message']);
+$createMessage = (new CreateMessage)->fill(['ticket_id' => 1, 'user_id' => 1, 'text' => 'Message']);
+$message = $api->getTicketApi()->postMessage($createMessage);
 ```
