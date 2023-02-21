@@ -30,7 +30,7 @@ You can initialise the API client by creating an `ApiContext`.
 $hostname = 'example.com';
 $apiToken = 'JF9veGtKLw&8lVddyL9z14n&E3Y9JA65';
 
-$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
 $api = new \SupportPal\ApiClient\SupportPal($context);
 ```
 
@@ -41,14 +41,14 @@ $api = new \SupportPal\ApiClient\SupportPal($context);
 If your help desk runs from a sub directory, for example `https://example.com/support`, you can initialise the client like so:
 
 ```php
-$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
 $context->setPath('support');
 ```
 
 If you have not enabled pretty URLs, you will need to set the path to include `index.php`:
 
 ```php
-$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
 $context->setPath('index.php/support');
 ```
 
@@ -57,7 +57,7 @@ $context->setPath('index.php/support');
 By default the API client uses `https`. If you haven't setup an SSL certificate for your help desk you can switch to `http`:
 
 ```php
-$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
 $context->disableSsl();
 ```
 
@@ -66,7 +66,7 @@ $context->disableSsl();
 If you're using a self-signed certificate, you will need to disable SSL verification:
 
 ```php
-$context = new \SupportPal\ApiClient\Model\ApiContext($hostname, $apiToken);
+$context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
 $requestDefaults = new \SupportPal\ApiClient\Model\RequestDefaults;
 $requestDefaults->disableSslVerification();
 $api = new \SupportPal\ApiClient\SupportPal($context, $requestDefaults);
@@ -82,7 +82,7 @@ The library's core class `\SupportPal\ApiClient\SupportPal` exposes an end point
 
 For example:
 ```php
-use SupportPal\ApiClient\Model\ApiContext;
+use SupportPal\ApiClient\Config\ApiContext;
 use SupportPal\ApiClient\SupportPal;
 
 $api = new SupportPal(new ApiContext('example.com', 'foo'));
