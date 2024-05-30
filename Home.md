@@ -67,7 +67,7 @@ If you're using a self-signed certificate, you will need to disable SSL verifica
 
 ```php
 $context = new \SupportPal\ApiClient\Config\ApiContext($hostname, $apiToken);
-$requestDefaults = new \SupportPal\ApiClient\Model\RequestDefaults;
+$requestDefaults = new \SupportPal\ApiClient\Config\RequestDefaults;
 $requestDefaults->disableSslVerification();
 $api = new \SupportPal\ApiClient\SupportPal($context, $requestDefaults);
 ```
