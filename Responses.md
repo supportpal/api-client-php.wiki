@@ -1,4 +1,4 @@
-For successful calls, depending on the function called, the response from the client will either be a single model or a `\SupportPal\ApiClient\Model\Collection\Collection` object, which is a collection of models.
+For successful calls, depending on the function called, the response from the client will either be a single model (extending `\SupportPal\ApiClient\Model\Model`) or a `\SupportPal\ApiClient\Model\Collection` object, which is a collection of models.
 
 ## Models
 
@@ -8,18 +8,22 @@ If we fetch a single user, our response will be a [User](https://github.com/supp
 $user = $api->getUser(123);
 ```
 
-Model data can be accessed via getters methods:
+Model data can be accessed as attributes on the model.
 
 ```php
-$firstname = $user->getFirstname(); // 'John'
-$lastname = $user->getLastname(); // 'Doe'
+$firstname = $user->firstname; // 'John'
+$lastname = $user->lastname; // 'Doe'
 
-$formattedName = $user->getFormattedName(); // 'John Doe'
+$formattedName = $user->formatted_name; // 'John Doe'
 
-$active = $user->getActive(); // 1
+$active = $user->active; // 1
 ```
 
-\* The attributes returned from the API use `snake_case` while the getters defined in this library use `camelCase`.
+To retrieve all attributes on the model, you can call the `toArray()` function.
+
+```php
+$data = $user->toArray();
+```
 
 ## Collections
 
@@ -27,26 +31,30 @@ If we fetch multiple users, our response will be a collection which contains an 
 
 ```php
 $users = $api->getUsers();
+
+// Direct usage of collection
+foreach ($users as $user) {
+   ...
+}
+
+// Converting to an array first
+$usersArray = $users->all();
 ```
 
-The collection class contains the following attributes:
+Each model in the collection can be handled in the same way as described above.
+
+There are two important counts available on the collection:
 
 ```php
 // The total number of records that were found for this endpoint, not considering 
 // the `limit` or `start` options. Useful for pagination.
-$count = $users->getCount(); // 1000
+$totalCount = $users->totalCount(); // 1000
 
 // The total number of models included in the response data.
-$modelsCount = $users->getModelsCount(); // 50
-
-// An array of models.
-$models = $users->getModels();
-foreach ($models as $model) {
-    ...
-}
+$count = $users->count(); // 50
 ```
 
-Each model in the array can be handled in the same way as described above.
+The collection class extends [Laravel's `Illuminate\Support\Collection` class](https://laravel.com/docs/11.x/collections), thus giving access to all the same methods available such as `map` and `filter`.
 
 ## Exception Handling
 
