@@ -5,8 +5,8 @@ In this wiki, we will cover installing and using the client, all endpoints avail
 ## Requirements
 
 The API client has the following minimum system requirements:
-- SupportPal 3.3.0
-- PHP 7.2.5
+- SupportPal 5.0.0
+- PHP 8.1
 
 ## Getting Started
 
@@ -87,7 +87,7 @@ use SupportPal\ApiClient\SupportPal;
 
 $api = new SupportPal(new ApiContext('example.com', 'foo'));
 
-echo $api->getCoreApi()->getSettings()->getSetting('admin_folder'); // "admin"
+echo $api->getCoreApi()->getSettings()->admin_folder; // "admin"
 ```
 
 Find all the supported endpoints under the Reference section in the Wiki sidebar.
