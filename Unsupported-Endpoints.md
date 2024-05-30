@@ -1,16 +1,13 @@
 ## Constructing a request
 
-For unimplemented API endpoints, you can construct a generic request using the request factory.
+For unimplemented API endpoints, you can construct a generic request using a request.
 
 ```php
-$request = $api
-    ->getRequestFactory()
+$request = $api->getRequest()
     ->create($method, $endpoint, $headers = [], $bodyData = []);
 
 $response = $api->sendRequest($request);
 ```
-
-\* Please send a PR, with tests, if you're using a new API end point!
 
 ## Processing a response
 
@@ -28,8 +25,7 @@ $data = json_decode($body, true);
 ### Fetching comments
 
 ```php
-$request = $api
-    ->getRequestFactory()
+$request = $api->getRequest()
     ->create('GET', 'selfservice/comment');
 
 $api->sendRequest($request);
@@ -38,8 +34,7 @@ $api->sendRequest($request);
 ### Fetching comments awaiting moderation
 
 ```php
-$request = $api
-    ->getRequestFactory()
+$request = $api->getRequest()
     ->create('GET', 'selfservice/comment', [], ['status' => 0]);
 
 $api->sendRequest($request);
@@ -56,8 +51,7 @@ $data = [
     'status'       => 3,
     'notify_reply' => 0,
 ];
-$request = $api
-    ->getRequestFactory()
+$request = $api->getRequest()
     ->create('POST', 'selfservice/comment', [], $data);
 
 $api->sendRequest($request);
@@ -66,8 +60,7 @@ $api->sendRequest($request);
 ### Deleting a comment
 
 ```php
-$request = $api
-    ->getRequestFactory()
+$request = $api->getRequest()
     ->create('DELETE', 'selfservice/comment/1');
 
 $api->sendRequest($request);
