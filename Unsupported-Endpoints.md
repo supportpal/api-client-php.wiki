@@ -13,7 +13,7 @@ $response = $api->sendRequest($request);
 
 The response object implements a PSR-7 response, `Psr\Http\Message\ResponseInterface`, see https://docs.guzzlephp.org/en/stable/quickstart.html#using-responses for more information.
 
-As the SupportPal API returns JSON, you will need to decode the string to be able to use it.
+As the SupportPal API returns JSON, you will need to JSON decode the string.
 
 ```php
 $body = (string) $response->getBody();
