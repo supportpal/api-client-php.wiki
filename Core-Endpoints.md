@@ -20,6 +20,14 @@ $brands = $api->getCoreApi()->getBrands(['enabled' => 1]);
 $brand = $api->getCoreApi()->getBrand($id);
 ```
 
+## General Settings
+
+#### `GET /core/settings`
+
+```php
+$settings = $api->getCoreApi()->getSettings();
+```
+
 ## IP Bans
 
 #### `GET /core/ipban`
@@ -160,12 +168,4 @@ For a full list of parameters, see https://api.supportpal.com/api.html#core-spam
 
 ```php
 $api->getCoreApi()->deleteSpamRule($id);
-```
-
-## General Settings
-
-#### `GET /core/settings`
-
-```php
-$settings = $api->getCoreApi()->getSettings();
 ```
