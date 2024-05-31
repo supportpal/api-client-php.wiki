@@ -9,6 +9,10 @@
 
 * [Core Endpoints][coreendpoints]
     * [Brands][coreendpoints-brands]
+    * [IP Bans][coreendpoints-ipbans]
+    * [IP Whitelist][coreendpoints-ipwhitelist]
+    * [Languages][coreendpoints-languages]
+    * [Spam Rules][coreendpoints-spamrules]
     * [General Settings][coreendpoints-generalsettings]
 * [User Endpoints][userendpoints]
     * [Custom Fields][userendpoints-customfields]
@@ -41,6 +45,10 @@
 
 [coreendpoints]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints
 [coreendpoints-brands]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#brands
+[coreendpoints-ipbans]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#ip-bans
+[coreendpoints-ipwhitelist]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#ip-whitelist
+[coreendpoints-languages]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#languages
+[coreendpoints-spamrules]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#spam-rules
 [coreendpoints-generalsettings]: https://github.com/supportpal/api-client-php/wiki/Core-Endpoints#general-settings
 
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
