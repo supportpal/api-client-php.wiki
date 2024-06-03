@@ -43,16 +43,24 @@ $user = $api->getUserApi()->getUser(1);
 #### `POST /user/user`
 
 ```php
-$createUser = (new \SupportPal\ApiClient\Model\User\Request\CreateUser)->fill(
-    ['firstname' => 'Joe', 'lastname' => 'Bloggs', 'email' => 'email@email.com']
-);
-$user = $api->getUserApi()->postUser($createUser);
+$createUser = new \SupportPal\ApiClient\Model\User\Request\CreateUser([
+    'firstname' => 'Joe',
+    'lastname'  => 'Bloggs',
+    'email'     => 'email@email.com',
+]);
+$user = $api->getUserApi()->createUser($createUser);
 ```
 
 #### `PUT /user/user/{id}`
 
 ```php
-$user = $api->getUserApi()->updateUser($userObject, ['email' => 'newemail@email.com']); // $userObject `id` field should map to a user in helpdesk, optionally fetched from getUser call.
+$user = $api->getUserApi()->updateUser($id, new \SupportPal\ApiClient\Model\User\Request\UpdateUser(['email' => 'newemail@email.com']));
+```
+
+#### `DELETE /user/user/{id}`
+
+```php
+$api->getUserApi()->deleteUser($id);
 ```
 
 ## User Groups
