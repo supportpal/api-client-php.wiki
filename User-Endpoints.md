@@ -54,7 +54,8 @@ $user = $api->getUserApi()->createUser($createUser);
 #### `PUT /user/user/{id}`
 
 ```php
-$user = $api->getUserApi()->updateUser($id, new \SupportPal\ApiClient\Model\User\Request\UpdateUser(['email' => 'newemail@email.com']));
+$updateUser = new \SupportPal\ApiClient\Model\User\Request\UpdateUser(['email' => 'newemail@email.com']);
+$user = $api->getUserApi()->updateUser($id, $updateUser);
 ```
 
 #### `DELETE /user/user/{id}`
