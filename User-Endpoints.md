@@ -20,7 +20,7 @@ $operators = $api->getUserApi()->getOperators(['active' => 1]);
 $operator = $api->getUserApi()->getOperator(1);
 ```
 
-#### `POST /user/user`
+#### `POST /user/operator`
 
 ```php
 $createOperator = new \SupportPal\ApiClient\Model\User\Request\CreateOperator([
@@ -33,12 +33,16 @@ $createOperator = new \SupportPal\ApiClient\Model\User\Request\CreateOperator([
 $operator = $api->getUserApi()->createOperator($createOperator);
 ```
 
-#### `PUT /user/user/{id}`
+For a full list of parameters, see https://api.supportpal.com/api.html#user-operator-post
+
+#### `PUT /user/operator/{id}`
 
 ```php
 $updateOperator = new \SupportPal\ApiClient\Model\User\Request\UpdateOperator(['email' => 'newemail@email.com']);
 $operator = $api->getUserApi()->updateOperator($id, $updateOperator);
 ```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#user-operator-put
 
 #### `DELETE /user/operator/{id}`
 
