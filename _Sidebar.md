@@ -16,6 +16,7 @@
     * [Spam Rules][coreendpoints-spamrules]
 * [User Endpoints][userendpoints]
     * [Custom Fields][userendpoints-customfields]
+    * [Settings][userendpoints-settings]
     * [Users][userendpoints-users]
     * [User Groups][userendpoints-usergroups]
 * [Ticket Endpoints][ticketendpoints]
@@ -53,6 +54,7 @@
 
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
 [userendpoints-customfields]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#custom-fields
+[userendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#settings
 [userendpoints-users]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#users
 [userendpoints-usergroups]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#user-groups
 
