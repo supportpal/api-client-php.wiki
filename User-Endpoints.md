@@ -1,23 +1,49 @@
 Below are the currently supported user endpoints.
 
-## Custom Fields
+## Operators
 
-#### `GET /user/customfield`
+#### `GET /user/operator`
 
 ```php
-$customfields = $api->getUserApi()->getCustomFields();
+$operators = $api->getUserApi()->getOperators();
 ```
 
-You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-custom-field-get
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-operator-get
 
 ```php
-$customfields = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
+$operators = $api->getUserApi()->getOperators(['active' => 1]);
 ```
 
-#### `GET /user/customfield/{id}`
+#### `GET /user/operator/{id}`
 
 ```php
-$customfield = $api->getUserApi()->getCustomField(1);
+$operator = $api->getUserApi()->getOperator(1);
+```
+
+#### `POST /user/user`
+
+```php
+$createOperator = new \SupportPal\ApiClient\Model\User\Request\CreateOperator([
+    'firstname' => 'Joe',
+    'lastname'  => 'Bloggs',
+    'email'     => 'email@email.com',
+])
+    ->addToGroup(1);
+
+$operator = $api->getUserApi()->createOperator($createOperator);
+```
+
+#### `PUT /user/user/{id}`
+
+```php
+$updateOperator = new \SupportPal\ApiClient\Model\User\Request\UpdateOperator(['email' => 'newemail@email.com']);
+$operator = $api->getUserApi()->updateOperator($id, $updateOperator);
+```
+
+#### `DELETE /user/operator/{id}`
+
+```php
+$api->getUserApi()->deleteOperator($id);
 ```
 
 ## Settings
@@ -70,6 +96,26 @@ $user = $api->getUserApi()->updateUser($id, $updateUser);
 
 ```php
 $api->getUserApi()->deleteUser($id);
+```
+
+## User Custom Fields
+
+#### `GET /user/customfield`
+
+```php
+$customfields = $api->getUserApi()->getCustomFields();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-custom-field-get
+
+```php
+$customfields = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
+```
+
+#### `GET /user/customfield/{id}`
+
+```php
+$customfield = $api->getUserApi()->getCustomField(1);
 ```
 
 ## User Groups
