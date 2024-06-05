@@ -50,6 +50,26 @@ For a full list of parameters, see https://api.supportpal.com/api.html#user-oper
 $api->getUserApi()->deleteOperator($id);
 ```
 
+## Organisation Custom Fields
+
+#### `GET /user/organisationcustomfield`
+
+```php
+$customfields = $api->getUserApi()->getOrganisationCustomFields();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-organisation-custom-field-get
+
+```php
+$customfields = $api->getUserApi()->getOrganisationCustomFields(['brand_id' => 1]);
+```
+
+#### `GET /user/organisationcustomfield/{id}`
+
+```php
+$customfield = $api->getUserApi()->getOrganisationCustomField(1);
+```
+
 ## Settings
 
 #### `GET /user/settings`
@@ -107,19 +127,19 @@ $api->getUserApi()->deleteUser($id);
 #### `GET /user/customfield`
 
 ```php
-$customfields = $api->getUserApi()->getCustomFields();
+$customfields = $api->getUserApi()->getUserCustomFields();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-custom-field-get
 
 ```php
-$customfields = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
+$customfields = $api->getUserApi()->getUserCustomFields(['brand_id' => 1]);
 ```
 
 #### `GET /user/customfield/{id}`
 
 ```php
-$customfield = $api->getUserApi()->getCustomField(1);
+$customfield = $api->getUserApi()->getUserCustomField(1);
 ```
 
 ## User Groups
