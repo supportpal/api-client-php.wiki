@@ -50,6 +50,52 @@ For a full list of parameters, see https://api.supportpal.com/api.html#user-oper
 $api->getUserApi()->deleteOperator($id);
 ```
 
+## Organisations
+
+#### `GET /user/organisation`
+
+```php
+$organisations = $api->getUserApi()->getOrganisations();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-organisation-get
+
+```php
+$organisations = $api->getUserApi()->getOrganisations(['brand_id' => 1]);
+```
+
+#### `GET /user/organisation/{id}`
+
+```php
+$organisation = $api->getUserApi()->getOrganisation(1);
+```
+
+#### `POST /user/organisation`
+
+```php
+$createOrganisation = new \SupportPal\ApiClient\Model\User\Request\CreateOrganisation(['name' => 'Company Name'])
+    ->addUser($userId = 1, $accessLevel = 0);
+
+$organisation = $api->getUserApi()->createOrganisation($createOrganisation);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#user-organisation-post
+
+#### `PUT /user/organisation/{id}`
+
+```php
+$updateOrganisation = new \SupportPal\ApiClient\Model\User\Request\UpdateOrganisation(['name' => 'New Company Name']);
+$organisation = $api->getUserApi()->updateOrganisation($id, $updateOrganisation);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#user-organisation-put
+
+#### `DELETE /user/organisation/{id}`
+
+```php
+$api->getUserApi()->deleteOrganisation($id);
+```
+
 ## Operator Groups
 
 #### `GET /user/operatorgroup`
