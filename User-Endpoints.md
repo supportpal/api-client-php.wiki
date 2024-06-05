@@ -20,6 +20,14 @@ $customfields = $api->getUserApi()->getCustomFields(['brand_id' => 1]);
 $customfield = $api->getUserApi()->getCustomField(1);
 ```
 
+## Settings
+
+#### `GET /user/settings`
+
+```php
+$settings = $api->getUserApi()->getSettings();
+```
+
 ## Users
 
 #### `GET /user/user`
