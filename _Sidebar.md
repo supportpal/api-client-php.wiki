@@ -56,6 +56,7 @@
 
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
 [userendpoints-operators]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#operators
+[userendpoints-operatorrgroups]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#operator-groups
 [userendpoints-organisationcustomfields]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#organisation-custom-fields
 [userendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#settings
 [userendpoints-users]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#users
