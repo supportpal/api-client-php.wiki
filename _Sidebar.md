@@ -17,6 +17,7 @@
 * [User Endpoints][userendpoints]
     * [Operators][userendpoints-operators]
     * [Operator Groups][userendpoints-operatorgroups]
+    * [Organisations][userendpoints-organisations]
     * [Organisation Custom Fields][userendpoints-organisationcustomfields]
     * [Settings][userendpoints-settings]
     * [Users][userendpoints-users]
@@ -58,6 +59,7 @@
 [userendpoints]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints
 [userendpoints-operators]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#operators
 [userendpoints-operatorgroups]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#operator-groups
+[userendpoints-organisations]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#organisations
 [userendpoints-organisationcustomfields]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#organisation-custom-fields
 [userendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#settings
 [userendpoints-users]: https://github.com/supportpal/api-client-php/wiki/User-Endpoints#users
