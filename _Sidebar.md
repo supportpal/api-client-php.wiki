@@ -16,6 +16,7 @@
     * [Spam Rules][coreendpoints-spamrules]
 * [User Endpoints][userendpoints]
     * [Operators][userendpoints-operators]
+    * [Operator Groups][userendpoints-operatorgroups]
     * [Organisation Custom Fields][userendpoints-organisationcustomfields]
     * [Settings][userendpoints-settings]
     * [Users][userendpoints-users]
