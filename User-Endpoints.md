@@ -50,6 +50,26 @@ For a full list of parameters, see https://api.supportpal.com/api.html#user-oper
 $api->getUserApi()->deleteOperator($id);
 ```
 
+## Operator Groups
+
+#### `GET /user/operatorgroup`
+
+```php
+$groups = $api->getUserApi()->getOperatorGroups();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-operator-group-get
+
+```php
+$groups = $api->getUserApi()->getOperatorGroups(['order_column' => 'name']);
+```
+
+#### `GET /user/operatorgroup/{id}`
+
+```php
+$group = $api->getUserApi()->getOperatorGroup(1);
+```
+
 ## Organisation Custom Fields
 
 #### `GET /user/organisationcustomfield`
@@ -147,17 +167,17 @@ $customfield = $api->getUserApi()->getUserCustomField(1);
 #### `GET /user/usergroup`
 
 ```php
-$groups = $api->getUserApi()->getGroups();
+$groups = $api->getUserApi()->getUserGroups();
 ```
 
 You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#user-user-group-get
 
 ```php
-$groups = $api->getUserApi()->getGroups(['order_column' => 'name']);
+$groups = $api->getUserApi()->getUserGroups(['order_column' => 'name']);
 ```
 
 #### `GET /user/usergroup/{id}`
 
 ```php
-$group = $api->getUserApi()->getGroup(1);
+$group = $api->getUserApi()->getUserGroup(1);
 ```
