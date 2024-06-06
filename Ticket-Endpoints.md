@@ -199,6 +199,27 @@ $message = $api->getTicketApi()->getMessage(1);
 #### `POST /ticket/message`
 
 ```php
-$createMessage = (new CreateMessage)->fill(['ticket_id' => 1, 'user_id' => 1, 'text' => 'Message']);
-$message = $api->getTicketApi()->postMessage($createMessage);
+$createMessage = new \SupportPal\ApiClient\Model\Ticket\Request\CreateMessage([
+    'ticket_id' => 1,
+    'user_id'   => 1,
+    'text'      => 'Message'
+]);
+$message = $api->getTicketApi()->createMessage($createMessage);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#ticket-message-post
+
+#### `PUT /ticket/message/{id}`
+
+```php
+$updateMessage = new \SupportPal\ApiClient\Model\Ticket\Request\UpdateMessage(['text' => 'New Text']);
+$message = $api->getTicketApi()->updateMessage($id, $updateMessage);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#ticket-message-put
+
+#### `DELETE /ticket/message/{id}`
+
+```php
+$api->getTicketApi()->deleteMessage($id);
 ```
