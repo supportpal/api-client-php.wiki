@@ -95,7 +95,7 @@ $createComment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateComme
     'status'       => 3,
     'notify_reply' => 0
 ]);
-$comment = $api->getSelfServiceApi()->createComment($createComment);
+$api->getSelfServiceApi()->createComment($createComment);
 ```
 
 ## Settings
