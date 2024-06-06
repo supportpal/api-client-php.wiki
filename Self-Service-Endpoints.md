@@ -87,8 +87,7 @@ $comments = $api->getSelfServiceApi()->getComments(['type_id' => 1]);
 #### `POST /selfservice/comment`
 
 ```php
-$comment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateComment;
-$comment->fill([
+$createComment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateComment([
     'text'         => 'foo',
     'article_id'   => 3,
     'type_id'      => 1,
@@ -96,7 +95,7 @@ $comment->fill([
     'status'       => 3,
     'notify_reply' => 0
 ]);
-$api->getSelfServiceApi()->postComment($comment);
+$comment = $api->getSelfServiceApi()->createComment($createComment);
 ```
 
 ## Settings
