@@ -122,7 +122,7 @@ $ticket = $api->getTicketApi()->getTicket(1);
 #### `POST /ticket/ticket`
 
 ```php
-$createTicket = (new \SupportPal\ApiClient\Model\Ticket\Request\CreateTicket)->fill([
+$createTicket = new \SupportPal\ApiClient\Model\Ticket\Request\CreateTicket([
     'user' => 1,
     'department' => 1,
     'status' => 1,
@@ -130,18 +130,25 @@ $createTicket = (new \SupportPal\ApiClient\Model\Ticket\Request\CreateTicket)->f
     'subject' => 'Subject',
     'text' => 'Message'
 ]);
-$ticket = $api->getTicketApi()->postTicket($createTicket);
+$ticket = $api->getTicketApi()->createTicket($createTicket);
 ```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#ticket-ticket-post
 
 #### `PUT /ticket/ticket/{id}`
 
 ```php
-$ticket = $api->getTicketApi()->updateTicket($ticketObject, ['status' => 2]); // $ticketObject `id` field should map to a ticket in helpdesk, optionally fetched from getTicket call.
+$updateTicket = new \SupportPal\ApiClient\Model\Ticket\Request\UpdateTicket(['status' => 2]);
+$ticket = $api->getTicketApi()->updateTicket($id, $updateTicket);
 ```
 
+For a full list of parameters, see https://api.supportpal.com/api.html#ticket-ticket-put
 
+#### `DELETE /ticket/ticket/{id}`
 
-
+```php
+$api->getTicketApi()->deleteTicket($id);
+```
 
 ## Ticket Attachments
 
