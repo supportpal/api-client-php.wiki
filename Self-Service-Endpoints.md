@@ -17,25 +17,37 @@ $articles = $api->getSelfServiceApi()->getArticles(['type_id' => 1]);
 #### `GET /selfservice/article/{id}`
 
 ```php
-$article = $api->getSelfServiceApi()->getArticle(1);
+$article = $api->getSelfServiceApi()->getArticle($id);
 ```
 
 Additional query parameters are available. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get-1
 
 ```php
-$article = $api->getSelfServiceApi()->getArticle(1, ['type_id' => 1, 'increment_views' => 1]);
+$article = $api->getSelfServiceApi()->getArticle($id, ['type_id' => 1, 'increment_views' => 1]);
 ```
 
 #### `GET /selfservice/article/search`
 
 ```php
-$articles = $api->getSelfServiceApi()->getArticlesByTerm('foo');
+$articles = $api->getSelfServiceApi()->getArticlesByTerm($term = 'foo');
 ```
 
 Additional filtering options are available. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get-2
 
 ```php
-$articles = $api->getSelfServiceApi()->getArticlesByTerm('foo', ['type_id' => 1]);
+$articles = $api->getSelfServiceApi()->getArticlesByTerm($term = 'foo', ['type_id' => 1]);
+```
+
+#### `GET /selfservice/article/related`
+
+```php
+$articles = $api->getSelfServiceApi()->getRelatedArticles($typeId = 1, $term = 'foo');
+```
+
+Additional filtering options are available. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-get-3
+
+```php
+$articles = $api->getSelfServiceApi()->getRelatedArticles($typeId = 1, $term = 'foo', ['protected' => 1]);
 ```
 
 ## Categories
@@ -55,7 +67,7 @@ $categories = $api->getSelfServiceApi()->getCategories(['type_id' => 1]);
 #### `GET /selfservice/category/{id}`
 
 ```php
-$category = $api->getSelfServiceApi()->getCategory();
+$category = $api->getSelfServiceApi()->getCategory($id);
 ```
 
 ## Comments
@@ -97,10 +109,22 @@ $settings = $api->getSelfServiceApi()->getSettings();
 
 ## Tags
 
+#### `GET /selfservice/tag`
+
+```php
+$tags = $api->getSelfServiceApi()->getTags();
+```
+
+Additional filtering options are available. For a full list of filtering options, see https://api.supportpal.com/api.html#self-service-tag-get
+
+```php
+$tags = $api->getSelfServiceApi()->getTags(['order_column' => 'name]);
+```
+
 #### `GET /selfservice/tag/{id}`
 
 ```php
-$tag = $api->getSelfServiceApi()->getTag(1);
+$tag = $api->getSelfServiceApi()->getTag($id);
 ```
 
 ## Types
@@ -115,4 +139,10 @@ Additional filtering options are available. For a full list of filtering options
 
 ```php
 $types = $api->getSelfServiceApi()->getTypes(['brand_id' => 1]);
+```
+
+#### `GET /selfservice/type/{id}`
+
+```php
+$type = $api->getSelfServiceApi()->getType($id);
 ```
