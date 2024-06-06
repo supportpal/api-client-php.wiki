@@ -102,8 +102,10 @@ $attachment = $api->getSelfServiceApi()->getAttachment(1);
 #### `GET /selfservice/attachment/{id}/download`
 
 ```php
-$api->getSelfServiceApi()->downloadAttachment(1);
+$stream = $api->getSelfServiceApi()->downloadAttachment(1);
 ```
+
+A [StreamInterface](https://github.com/php-fig/http-message/blob/master/src/StreamInterface.php) is returned.
 
 #### `POST /selfservice/attachment`
 
