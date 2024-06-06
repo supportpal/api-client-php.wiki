@@ -35,6 +35,7 @@
     * [Ticket Messages][ticketendpoints-ticketmessages]
 * [Self-Service Endpoints][selfserviceendpoints]
     * [Articles][selfserviceendpoints-articles]
+    * [Article Attachments][selfserviceendpoints-articleattachments]
     * [Categories][selfserviceendpoints-categories]
     * [Comments][selfserviceendpoints-comments]
     * [Settings][selfserviceendpoints-settings]
@@ -79,6 +80,7 @@
 
 [selfserviceendpoints]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints
 [selfserviceendpoints-articles]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#articles
+[selfserviceendpoints-articleattachments]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#article-attachments
 [selfserviceendpoints-categories]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#categories
 [selfserviceendpoints-comments]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#comments
 [selfserviceendpoints-settings]: https://github.com/supportpal/api-client-php/wiki/Self-Service-Endpoints#settings
