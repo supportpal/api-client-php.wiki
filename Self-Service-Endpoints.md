@@ -50,6 +50,35 @@ Additional filtering options are available. For a full list of supported filteri
 $articles = $api->getSelfServiceApi()->getRelatedArticles($typeId = 1, $term = 'foo', ['protected' => 1]);
 ```
 
+#### `POST /selfservice/article`
+
+```php
+$createArticle = new \SupportPal\ApiClient\Model\SelfService\Request\CreateArticle([
+    'author_id' => 1,
+    'title'     => 'Article title',
+    'text'      => 'Article text',
+    'category'  => [1],
+]);
+$article = $api->getSelfServiceApi()->createArticle($createArticle);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#self-service-article-post
+
+#### `PUT /selfservice/article/{id}`
+
+```php
+$updateArticle = new \SupportPal\ApiClient\Model\SelfService\Request\UpdateArticle(['published' => 1]);
+$article = $api->getSelfServiceApi()->updateArticle($id, $updateOperator);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#self-service-article-put
+
+#### `DELETE /selfservice/article/{id}`
+
+```php
+$api->getSelfServiceApi()->deleteArticle($id);
+```
+
 ## Categories
 
 #### `GET /selfservice/category`
@@ -97,6 +126,8 @@ $createComment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateComme
 ]);
 $api->getSelfServiceApi()->createComment($createComment);
 ```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#self-service-comment-post
 
 ## Settings
 
