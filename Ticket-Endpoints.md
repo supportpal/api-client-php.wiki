@@ -173,8 +173,10 @@ $attachment = $api->getTicketApi()->getAttachment(1);
 #### `GET /ticket/attachment/{id}/download`
 
 ```php
-$api->getTicketApi()->downloadAttachment(1);
+$stream = $api->getTicketApi()->downloadAttachment(1);
 ```
+
+A [StreamInterface](https://github.com/php-fig/http-message/blob/master/src/StreamInterface.php) is returned.
 
 ## Ticket Messages
 
