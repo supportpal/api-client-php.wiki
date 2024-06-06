@@ -79,6 +79,51 @@ For a full list of parameters, see https://api.supportpal.com/api.html#self-serv
 $api->getSelfServiceApi()->deleteArticle($id);
 ```
 
+## Article Attachments
+
+#### `GET /selfservice/attachment`
+
+```php
+$attachments = $api->getSelfServiceApi()->getAttachments();
+```
+
+You can filter the results as shown below. For a full list of supported filtering options, see https://api.supportpal.com/api.html#self-service-article-attachment-get
+
+```php
+$attachments = $api->getSelfServiceApi()->getAttachments(['article_id' => 1]);
+```
+
+#### `GET /selfservice/attachment/{id}`
+
+```php
+$attachment = $api->getSelfServiceApi()->getAttachment(1);
+```
+
+#### `GET /selfservice/attachment/{id}/download`
+
+```php
+$api->getSelfServiceApi()->downloadAttachment(1);
+```
+
+#### `POST /selfservice/attachment`
+
+```php
+$createAttachment = new \SupportPal\ApiClient\Model\SelfService\Request\CreateAttachment([
+    'article_id' => 1,
+    'filename'   => 'filename.txt',
+    'contents'   => base64_encode(file_get_contents($path)),
+]);
+$article = $api->getSelfServiceApi()->createAttachment($createAttachment);
+```
+
+For a full list of parameters, see https://api.supportpal.com/api.html#self-service-article-attachment-post
+
+#### `DELETE /selfservice/attachment/{id}`
+
+```php
+$api->getSelfServiceApi()->deleteAttachment($id);
+```
+
 ## Categories
 
 #### `GET /selfservice/category`
